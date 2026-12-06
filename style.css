@@ -15,6 +15,8 @@ body {
 }
 
 #menu .title {
+  font-weight: 600;
+  margin-bottom: 4px;
 }
 
 #menu ul {
@@ -24,11 +26,17 @@ body {
 }
 
 #menu li {
+  margin-bottom: 2px;
 }
 
 #menu li a {
   display: inline-block;
   color: #0864c7;
+  text-decoration: none;
+}
+
+#menu li a:hover {
+  text-decoration: underline;
 }
 
 #left {
@@ -121,4 +129,29 @@ sup, sub {
 }
 sub { 
   top: 0.4em; 
+}
+
+/* Simple mobile fallback */
+@media (max-width: 880px) {
+  body {
+    padding: 15px;
+  }
+  #left {
+    display: none;
+  }
+  #menu {
+    float: none;
+    width: auto;
+    text-align: left;
+    margin: 0 0 25px 0;
+  }
+  #menu li {
+    display: inline-block;
+    margin-right: 12px;
+  }
+  #content {
+    float: none;
+    width: 100%;
+    max-width: 500px;
+  }
 }
