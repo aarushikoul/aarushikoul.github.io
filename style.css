@@ -3,12 +3,14 @@
 body {
   font-family: "Google Sans", Helvetica, sans-serif;
   font-size: 13px;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 30px 24px;
 }
 
 #menu {
   float: right;
-  margin-top: 30px;
-  margin-right: 20px;
+  margin-top: 15px;
   text-align: right;
   width: 150px;
   font-family: "Google Sans", "Helvetica Neue", Helvetica, sans-serif;
@@ -40,118 +42,28 @@ body {
 }
 
 #left {
-  height: 1px;
-  float: left;
-  display: block;
-  min-width: 0;
-  overflow: hidden;
-  width: 200px;
-  margin: 0;
-  padding: 0;
+  display: none;
 }
 
 #content {
   margin-top: 15px;
-  float: left;
   width: 500px;
-}
-
-#content h1, #content h2, #content h3 {
-  font-family: "Google Sans", "Helvetica Neue", Helvetica, sans-serif;
-  margin: 0;
-}
-
-#content h2 {
-  margin-top: 2em;
-}
-
-#content .byline, #content .byline a, #content .note {
-  font-size: 10px;
-  color: #aaa;
-}
-
-#content a, #content a:visited {
-  color: #0864c7;
-}
-
-#content p, #content ul {
-  color: #333;
-  line-height: 18px;
-}
-
-#content sup.note {
-  display: inline-block;
-  margin-top: -5px;
-}
-
-#content p.notop {
-  margin-top: 0;
-}
-
-#content .thanks {
-  margin-top: 2em;
-  padding-top: 1em;
-  border-top: 1px solid #eee;
-  margin-bottom: 4em;
-  font-size: smaller;
-  color: #777;
-}
-
-#content .thanks a {
-  color: #777;
-}
-
-#content li {
-  margin-bottom: 0.7em;
-}
-
-#content .thumbs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 2em;
-}
-
-#content .thumbs img {
-  height: 100px;
-  width: auto;
-  display: block;
-}
-
-.post + .post {
-  margin-top: 50px;
-}
-
-sup, sub {
-  vertical-align: baseline;
-  position: relative;
-  top: -0.4em;
-}
-sub { 
-  top: 0.4em; 
+  max-width: 100%;
 }
 
 /* Simple mobile fallback */
-@media (max-width: 880px) {
+@media (max-width: 720px) {
   body {
-    padding: 15px;
-  }
-  #left {
-    display: none;
+    padding: 20px 20px;
   }
   #menu {
     float: none;
     width: auto;
     text-align: left;
-    margin: 0 0 25px 0;
+    margin: 0 0 28px 0;
   }
   #menu li {
     display: inline-block;
-    margin-right: 12px;
-  }
-  #content {
-    float: none;
-    width: 100%;
-    max-width: 500px;
+    margin-right: 14px;
   }
 }
