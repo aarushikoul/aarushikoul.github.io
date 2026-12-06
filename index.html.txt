@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Short one-line bio about what you write or build.</p>
+  </header>
+
+  <main>
+    <h2>Essays</h2>
+    <ul>
+      <li><a href="first-essay.html">The Title of Your First Essay</a> <span style="color:#666; font-size:0.9em;">— Thoughts Dec 2026</span></li>
+      <!-- Add new essays here as new <li> items -->
+    </ul>
+  </main>
+</body>
+</html>
